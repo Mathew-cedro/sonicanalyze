@@ -1,0 +1,166 @@
+Song Title,Artist,BPM,Key,Genre,Sentiment Score
+Neon Drifter,Kxllswitch,140.0,F# Minor,Dark Trap,-0.85
+After Hours,The Weeknd,120.5,A Minor,Late-Night R&B,-0.60
+Moth to a Flame,Swedish House Mafia,128.0,D Major,Stadium Rap,0.80
+Bleed the Night,Sable,92.3,B Minor,Dark Trap,-0.90
+Slow Burn,Jorja Smith,85.0,G Major,Late-Night R&B,-0.30
+Ultraviolet,Travis Scott,145.5,C# Minor,Dark Trap,-0.55
+Crown the King,Drake,98.0,E Major,Stadium Rap,0.75
+Velvet Static,SZA,110.0,A Major,Late-Night R&B,-0.20
+Iron Curtain,Playboi Carti,150.0,D Minor,Dark Trap,-0.70
+Colosseum,Kendrick Lamar,102.5,F Major,Stadium Rap,0.65
+Glass Horizon,Tame Impala,118.0,E Minor,Psychedelic Indie Pop,0.40
+Desert Sun,Frank Ocean,78.5,C Major,Avant-Garde Soul,-0.15
+Broken Frequencies,Burial,138.0,G# Minor,UK Garage,-0.75
+Smoke & Mirrors,J. Cole,94.0,A Minor,Conscious Boom Bap,-0.25
+Cold Marble,James Blake,72.0,D Minor,Ethereal Electronic,-0.65
+Wildfire Season,Tyler the Creator,88.5,F Major,Neo-Soul Hip-Hop,0.50
+Chrome Hearts,Future,148.0,C# Minor,Melodic Trap,-0.45
+Phantom Lights,Kaytranada,124.0,G Major,Electronic Funk,0.85
+Silver Lining,Lucky Daye,96.0,B Major,Modern Soul,0.60
+Gravity Wells,Bicep,130.0,A Minor,Melodic Techno,0.35
+Honey Trap,Cardi B,102.0,E Major,Glamour Rap,0.70
+Cathedral,Bon Iver,64.0,F# Major,Indie Folk,-0.40
+Sunken City,Denzel Curry,135.0,D Minor,Punk Rap,-0.50
+Ghost Protocol,Metro Boomin,143.0,C Minor,Cinematic Trap,-0.80
+Wax & Wane,H.E.R.,80.0,G Minor,Contemporary R&B,-0.35
+Stardust Riot,Doja Cat,115.0,A Major,Hyperpop-Adjacent Pop Rap,0.90
+Cerulean Sky,FKA Twigs,105.0,E Minor,Alternative R&B,-0.10
+Low Rider Anthem,Nipsey Hussle,90.0,C Major,West Coast Gangsta Rap,0.45
+Digital Rain,Aphex Twin,160.0,F# Minor,Intelligent Dance Music,-0.55
+Red Eye Flight,NAV,136.0,B Minor,Plugg Trap,-0.40
+Moonlit Frequency,Kelela,108.0,D Major,Club R&B,0.25
+Voltage,21 Savage,144.0,A# Minor,Street Trap,-0.65
+Sweet Decay,Arca,88.0,G# Minor,Experimental Electronic,-0.80
+Hometown Glory (Flip),Lil Durk,132.0,F Minor,Chicago Drill,-0.70
+Coastal Fog,Rex Orange County,74.0,C# Major,Bedroom Pop,0.20
+Northern Lights,Juice WRLD,140.5,E Minor,Emo Rap,-0.75
+Dust & Gold,Vince Staples,97.0,A Major,Minimalist West Coast Rap,-0.30
+Echo Chamber,Disclosure,126.0,G Major,Deep House,0.70
+Phantom Pain,NF,112.0,D Minor,Christian Rap,-0.60
+Ice Planet,Yeat,155.0,C# Minor,Rage Trap,0.55
+Lavender Haze,Taylor Swift,107.0,B Major,Synth-Pop,0.80
+Warzone Ballad,Rod Wave,86.0,F Major,Trap Soul,-0.50
+Rust Belt Blues,Isaiah Rashad,91.5,A Minor,Underground Hip-Hop,-0.20
+Crystal Cavern,Jon Hopkins,118.5,E Minor,Ambient Techno,0.15
+Streetlight Sermon,Big K.R.I.T.,95.0,D Major,Southern Soul Rap,0.55
+Bloodmoon,Lil Uzi Vert,147.0,G# Minor,Rockstar Trap,-0.85
+Mirror Pool,Solange,82.0,C Major,Experimental R&B,0.10
+Broken Crown,Meek Mill,104.0,F# Minor,Philly Drill,-0.45
+Satellite Static,Blood Orange,99.0,A Minor,Art Pop,0.05
+Apex Predator,Megan Thee Stallion,116.0,E Major,Bounce Rap,0.95
+Runaway,Kanye West,90.5,C# Major,Art Rap,-0.35
+Sicko Mode,Travis Scott,155.0,B Minor,Trap,0.75
+HUMBLE.,Kendrick Lamar,150.0,E Minor,Conscious Rap,0.60
+Bad Guy,Billie Eilish,135.0,A Minor,Dark Pop,-0.50
+Blinding Lights,The Weeknd,171.0,F Minor,Synthwave,0.85
+Savage,Megan Thee Stallion,130.0,G Major,Trap,0.90
+Rockstar,Post Malone,160.0,D Minor,Emo Trap,-0.40
+goosebumps,Travis Scott,130.0,F# Minor,Psychedelic Trap,-0.30
+Money Trees,Kendrick Lamar,78.0,A Minor,West Coast Hip-Hop,-0.10
+Thinkin Bout You,Frank Ocean,104.0,G Major,Indie R&B,0.30
+Self Control,Frank Ocean,85.0,E Major,Dreamy R&B,-0.25
+Pink + White,Frank Ocean,95.0,C Major,Neo-Soul,0.40
+Nights,Frank Ocean,102.0,D Minor,Lo-Fi R&B,-0.15
+Pyramids,Frank Ocean,108.0,A# Minor,Cinematic R&B,-0.45
+Hold On We're Going Home,Drake,115.0,F Major,Pop Rap,0.65
+Passionfruit,Drake,100.0,G# Major,Dancehall Fusion,0.75
+Marvins Room,Drake,72.0,C Minor,Introspective R&B,-0.70
+Look What You Made Me Do,Taylor Swift,128.0,A Minor,Dark Pop,-0.55
+Anti-Hero,Taylor Swift,97.0,E Major,Confessional Pop,-0.20
+Shake It Off,Taylor Swift,160.0,G Major,Bubblegum Pop,0.95
+Cranes in the Sky,Solange,88.0,D Major,Neo-Soul,-0.30
+Losing You,Solange,118.0,F# Major,Afro-Pop Fusion,0.25
+Stay Flo,Solange,92.0,A Major,Bedroom Soul,0.15
+Blessed,Daniel Caesar,84.0,C# Major,Gospel R&B,0.80
+Get You,Daniel Caesar,105.0,B Major,Romantic R&B,0.70
+Japanese Denim,Daniel Caesar,90.0,E Major,Soft Soul,0.55
+Best Part,Daniel Caesar,76.0,F Major,Acoustic Soul,0.65
+Superposition,Young the Giant,132.0,D Major,Indie Rock,0.45
+My Body is a Cage,Arcade Fire,68.0,D Minor,Baroque Indie,-0.60
+Sprawl II,Arcade Fire,125.0,A Major,Synth-Indie,0.50
+Everything Now,Arcade Fire,140.0,E Major,Art Rock,0.35
+No Cars Go,Arcade Fire,138.0,G Major,Orchestral Indie,0.60
+Redbone,Childish Gambino,98.0,D# Minor,Psychedelic Soul,-0.05
+This is America,Childish Gambino,154.0,A Minor,Avant-Garde Rap,-0.80
+3005,Childish Gambino,116.0,G Minor,Indie Rap,-0.35
+Camp,Childish Gambino,85.0,C Major,Folk Rap,-0.20
+Heartbeat,Childish Gambino,122.0,F Major,Electro-Pop Rap,0.30
+Terrified,Childish Gambino,95.0,A Minor,Soft Indie Rap,-0.45
+Sober,Childish Gambino,130.0,D Major,Neo-Soul Rap,0.20
+Sweatpants,Childish Gambino,148.0,C# Minor,Aggressive Indie Rap,0.50
+Outside,Childish Gambino,88.0,E Minor,Alternative Rap,-0.55
+Telegraph Ave,Childish Gambino,84.0,G Major,Neo-Soul Rap,0.60
+Pop Out,Polo G,138.0,F Minor,Chicago Drill,-0.65
+Rapstar,Polo G,140.0,A Minor,Melodic Drill,-0.40
+Ruthless,Polo G,136.0,D Minor,Emotional Drill,-0.70
+Pop Star,Polo G,142.0,G Minor,Drill Pop,-0.30
+Hall of Fame,Polo G,134.0,B Minor,Inspirational Drill,0.55
+Martin & Gina,Polo G,86.0,C Major,Trap Soul,-0.25
+Through Da Storm,Polo G,92.0,E Minor,Introspective Drill,-0.50
+Juice,Lizzo,110.0,C# Major,Funk Pop,0.95
+Good as Hell,Lizzo,130.0,G Major,Empowerment Pop,0.90
+About Damn Time,Lizzo,108.0,F Major,Disco-Pop,0.92
+Truth Hurts,Lizzo,140.0,A Major,Sass Pop,0.70
+Rumors,Lizzo,118.0,D Major,Neo-Soul Pop,0.65
+Special,Lizzo,96.0,E Major,Uplifting Pop,0.88
+Grrrls,Lizzo,150.0,B Major,Punk Pop,0.85
+Frequency,Lil Uzi Vert,145.0,F# Minor,Rage Trap,-0.50
+XO Tour Llif3,Lil Uzi Vert,138.0,A Minor,Emo Rap,-0.85
+The Way Life Goes,Lil Uzi Vert,132.0,D Major,Melodic Trap,-0.40
+Money Longer,Lil Uzi Vert,148.0,C Minor,Trap,0.60
+Flooded,Lil Uzi Vert,155.0,G# Minor,Rage Trap,0.50
+Sanguini,Lil Uzi Vert,160.0,B Minor,Gothic Trap,-0.75
+Futsal Shuffle,Lil Uzi Vert,165.0,E Minor,Dance Trap,0.80
+Ghost,Justin Bieber,115.0,C Major,Pop,-0.20
+Peaches,Justin Bieber,98.0,F Major,Pop R&B,0.75
+Hold On,Justin Bieber,126.0,A Major,Uplifting Pop,0.65
+Anyone,Justin Bieber,132.0,G Major,Power Ballad,0.70
+Love Yourself,Justin Bieber,104.0,E Major,Acoustic Pop,0.10
+Sorry,Justin Bieber,100.0,D Major,Dance Pop,0.55
+What Do You Mean,Justin Bieber,122.0,C# Minor,Tropical Pop,0.30
+Montero,Lil Nas X,154.0,B Minor,Pop Rap,0.40
+Industry Baby,Lil Nas X,149.0,G Major,Trap Pop,0.85
+Old Town Road,Lil Nas X,136.0,B Major,Country Trap,0.80
+Sun Goes Down,Lil Nas X,105.0,F# Minor,Introspective Pop,-0.50
+That's What I Want,Lil Nas X,120.0,A Major,Synth-Pop,0.60
+Dead Right Now,Lil Nas X,118.0,D Minor,Dark Pop,-0.65
+Thats What I Want,Lil Nas X,120.0,A Major,Pop Rap,0.55
+Heartless,Kanye West,140.0,F Minor,Chipmunk Soul,-0.60
+Stronger,Kanye West,104.0,D Major,Electro Hip-Hop,0.80
+Gold Digger,Kanye West,108.0,B Minor,Sample Rap,0.50
+Power,Kanye West,88.0,E Minor,Epic Rap,0.40
+All Falls Down,Kanye West,90.0,G Minor,Conscious Rap,-0.30
+Jesus Walks,Kanye West,78.0,A Minor,Gospel Rap,0.35
+Flashing Lights,Kanye West,122.0,C Major,Electronic Rap,0.20
+Fade,Kanye West,124.0,F# Major,Chicago House,0.70
+On Sight,Kanye West,136.0,D Minor,Industrial Trap,-0.40
+Hold My Liquor,Kanye West,80.0,A Minor,Dark Electronic,-0.75
+New Slaves,Kanye West,85.0,B Minor,Protest Rap,-0.65
+Bound 2,Kanye West,96.0,G Major,Soul Sample Rap,0.45
+Slow Motion,Trey Songz,82.0,C Major,Bedroom R&B,0.30
+Na Na,Trey Songz,106.0,F Major,Pop R&B,0.75
+Can't Help But Wait,Trey Songz,78.0,A Minor,Classic R&B,-0.35
+Say Aah,Trey Songz,112.0,D Major,Club R&B,0.80
+Dive,Ed Sheeran,88.0,E Minor,Indie Folk Pop,-0.25
+Shape of You,Ed Sheeran,96.0,C# Minor,Tropical Pop,0.80
+Perfect,Ed Sheeran,95.0,A Major,Romantic Pop,0.85
+Bad Habits,Ed Sheeran,126.0,G# Minor,Dark Pop,0.40
+Shivers,Ed Sheeran,144.0,B Minor,Indie Dance,0.75
+Overpass Graffiti,Ed Sheeran,118.0,F Major,Alternative Pop,0.50
+Visiting Hours,Ed Sheeran,76.0,D Major,Grief Folk,-0.70
+Leave the Door Open,Bruno Mars,96.0,D Major,Classic Soul,0.75
+Smokin Out the Window,Bruno Mars,112.0,G Minor,Funk Soul,-0.15
+Skate,Bruno Mars,104.0,A Major,Neo-Soul,0.70
+Finesse,Bruno Mars,108.0,F Major,New Jack Swing,0.85
+24K Magic,Bruno Mars,120.0,A# Major,Funk Pop,0.92
+That's What I Like,Bruno Mars,115.0,A Major,R&B Pop,0.88
+Versace on the Floor,Bruno Mars,82.0,C Major,Romantic Soul,0.65
+Levitating,Dua Lipa,103.0,B Minor,Nu-Disco,0.88
+Physical,Dua Lipa,144.0,C# Minor,Dance Pop,0.90
+Don't Start Now,Dua Lipa,124.0,F# Minor,Disco Pop,0.70
+Break My Heart,Dua Lipa,118.0,A Minor,Pop,-0.10
+Cold Heart,Dua Lipa,112.0,D Major,Synth-Pop,0.50
+One Kiss,Dua Lipa,124.0,G Major,Dance Pop,0.80
+Hallucinate,Dua Lipa,122.0,E Major,Psychedelic Pop,0.65
+New Rules,Dua Lipa,116.0,D# Minor,Empowerment Pop,0.55
